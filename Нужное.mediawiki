@@ -1,0 +1,13 @@
+# Репозиторий
+       <repositories>
+           <repository>
+               <id>jitpack.io</id>
+               <url>https://jitpack.io</url>
+           </repository>
+        </repositories>
+# Зависимость
+  <dependency>
+        <groupId>com.github.MilconLabs</groupId>
+        <artifactId>MilconLib</artifactId>
+        <version>v1</version>
+   </dependency>
